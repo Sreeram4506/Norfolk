@@ -301,7 +301,7 @@ export const collectionsConfig: CollectionsConfig = {
       title: "Upcoming Projects", 
       year: "Future Horizons", 
       description: "A preview of our next generation of developments. We are currently breaking ground on ambitious projects that will redefine modern living and commercial spaces with cutting-edge design and sustainability.", 
-      image: "/images/Completed.jpeg" 
+      image: "/images/upcoming-project.jpeg" 
     },
   ],
 };

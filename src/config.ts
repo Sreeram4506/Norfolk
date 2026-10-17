@@ -177,6 +177,12 @@ export const exhibitionsConfig: ExhibitionsConfig = {
   ctaText: "View Project",
   exhibitions: [
     {
+      id: 9,
+      title: "Upcoming Project",
+      image: "/images/upcoming-project.jpeg",
+      date: "Upcoming",
+    },
+    {
       id: 8,
       title: "Hedgerow",
       video: "/videos/hedgerow compketed.mp4",

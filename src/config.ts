@@ -178,7 +178,7 @@ export const exhibitionsConfig: ExhibitionsConfig = {
   exhibitions: [
     {
       id: 9,
-      title: "Upcoming Project",
+      title: "11 Stonegate Ln. Westwood",
       image: "/images/upcoming-project.jpeg",
       date: "Upcoming",
     },

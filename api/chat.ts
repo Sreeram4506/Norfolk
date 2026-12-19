@@ -1,11 +1,15 @@
 import { VercelRequest, VercelResponse } from '@vercel/node';
 
 const CHAT_API_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
-const API_KEY = process.env.NVIDIA_API_KEY || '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';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  const apiKey = process.env.NVIDIA_API_KEY?.trim();
+  if (!apiKey) {
+    return res.status(503).json({ error: 'AI service is not configured' });
   }
 
   try {
@@ -15,7 +19,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': `Bearer ${API_KEY}`,
+        'Authorization': `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
         model: model || 'meta/llama-3.1-405b-instruct',
